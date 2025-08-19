@@ -1,0 +1,37 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+.my-button {
+  background-color: green;
+  color: white;
+  padding: 10px 20px;
+  border: hsl(0, 87%, 44%);
+  border-radius: 15px;
+  cursor: pointer;
+  font-size: larger;
+}
+.bg {
+  background: rgba(88, 84, 84, 0.135);
+  padding: 60px;
+  width: 100%;
+}
+.my-button:hover {
+  background-color: darkgreen;
+}
+.button {
+  background-color: green;
+  color: white;
+  padding: 15px 30px;
+  border: hsl(0, 87%, 44%);
+  /* border-radius: 15px; */
+  cursor: pointer;
+  font-size: larger;
+  margin: 20px;
+}
+
+.button:hover {
+  background-color: darkgreen;
+}
